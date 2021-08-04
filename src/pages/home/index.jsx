@@ -1,10 +1,13 @@
 import React from 'react'
 import Page from '../../containers/Page'
-import AlbumLink from '../../components/AlbumLink'
+import MarkdownBody from '../../containers/Page/MarkdownBody'
+import content from '../../content/home'
 
 const Home = () => (
-    <Page isWide>
-        <AlbumLink />
+    <Page>
+        <MarkdownBody {...{ title: 'Home' }}>
+            {content}
+        </MarkdownBody>
     </Page>
 )
 
