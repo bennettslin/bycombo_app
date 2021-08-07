@@ -5,7 +5,7 @@ import content from '../../content/apply'
 
 const Apply = () => (
     <Page>
-        <MarkdownBody showContactEmail {...{ title: 'Apply' }}>
+        <MarkdownBody {...{ title: 'Apply' }}>
             {content}
         </MarkdownBody>
     </Page>
