@@ -275,7 +275,11 @@ Indie artists strive *not* to need a label, and some keep at it even after signi
 
 BYCombo just needs artists like you, who *want* to need a label, to join with the Bobtail Yearlings and go for the stag, over and over— despite ending up with nothing, again and again— until others [finally reciprocate](${REFERENCE_PATH}/finally-reciprocate#) the courage to partner with us. Yes, it's the definition of insanity… but to stick with hares is to live in cultural poverty forever. So how about it?
 
-### ${++sectionCounter}. Lowered barriers let in pollution
+${'  ' || `
+// TODO: Review title.
+`}
+
+### ${++sectionCounter}. Lowered barriers lead to pollution
 
 To "democratize" Twitter, Elon Musk made the [blue checkmark](${REFERENCE_PATH}/blue-checkmark#) available to all, for a small fee; he wanted *everyone* to have a voice, not just those verified under legacy criteria. Likewise, the indie camp wants *every* artist to be heard, not just those "verified" by a label— so they encourage the use of online tools that offer all the same benefits, for a small portion of one's time and energy.
 
@@ -295,7 +299,7 @@ ${'  ' || `
 // TODO: Keep working on. Mention "tragedy of the commons."
 `}
 
-To nurture its "creative middle class," then, indie rock neglected our history makers— like ranchers killing off predators to protect their livestock. But this has led to overpopulation
+To be kind to its "creative middle class," then, indie rock ended up being cruel to our history makers— like ranchers killing off predators to protect their livestock. But this has led to overpopulation of the commons.
 
 Yet predators keep nature in balance, by thinning out the weakest in the herds. What if history makers do the same for the arts, by thinning out the middling artists?
 
