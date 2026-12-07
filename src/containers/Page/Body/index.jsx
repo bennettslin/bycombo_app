@@ -43,9 +43,11 @@ const Body = () => {
                             {`# ${formattedTitle}`}
                         </Markdown>
                     )}
-                    <Heading {...{ level: 5 }}>
-                        {dateText}
-                    </Heading>
+                    {dateText && (
+                        <Heading {...{ level: 5 }}>
+                            {dateText}
+                        </Heading>
+                    )}
                 </Flex>
             )}
             {body && (
