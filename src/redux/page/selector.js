@@ -19,10 +19,6 @@ export const mapIsPointerDown = (
     { [PAGE_STORE]: { isPointerDown } },
 ) => isPointerDown
 
-export const mapIsLinkCopied = (
-    { [PAGE_STORE]: { isLinkCopied } },
-) => isLinkCopied
-
 export const mapSelectedPagePath = (
     { [PAGE_STORE]: { selectedPagePath } },
 ) => selectedPagePath

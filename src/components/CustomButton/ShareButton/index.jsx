@@ -1,25 +1,28 @@
-import React, { useState } from 'react'
+import React, { useRef, useState } from 'react'
 import PropTypes from 'prop-types'
 import cx from 'classnames'
-import { useDispatch, useSelector } from 'react-redux'
+import { useSelector } from 'react-redux'
 import CustomButton from '../../CustomButton'
 import Svg from '../../Svg'
 import copyUrl from '../../../assets/svgs/socialMedia/copyUrl'
 import copyUrlCopied from '../../../assets/svgs/socialMedia/copyUrlCopied'
-import { updateIsLinkCopied } from '../../../redux/page/action'
-import { mapIsLinkCopied, mapSelectedPagePath } from '../../../redux/page/selector'
+import { mapSelectedPagePath } from '../../../redux/page/selector'
 import { getUrlFromPathAndLinkId } from '../../../utils/pages/path'
 import './style'
 
 const ShareButton = ({ linkId, ...rest }) => {
     const
-        dispatch = useDispatch(),
+        copiedUrlRef = useRef(),
         selectedPagePath = useSelector(mapSelectedPagePath),
-        isLinkCopied = useSelector(mapIsLinkCopied),
+        [isCopied, setIsCopied] = useState(false),
         [copyTimeoutId, setCopyTimeoutId] = useState(-1)
 
+    copiedUrlRef.current = isCopied
+
     const resetCopiedUrlKey = () => {
-        dispatch(updateIsLinkCopied())
+        if (copiedUrlRef.current) {
+            setIsCopied(false)
+        }
     }
 
     const handleButtonClick = () => {
@@ -29,7 +32,7 @@ const ShareButton = ({ linkId, ...rest }) => {
         ))
 
         clearTimeout(copyTimeoutId)
-        dispatch(updateIsLinkCopied(true))
+        setIsCopied(true)
 
         setCopyTimeoutId(setTimeout(
             resetCopiedUrlKey,
@@ -49,7 +52,7 @@ const ShareButton = ({ linkId, ...rest }) => {
         >
             <Svg
                 {...{
-                    src: isLinkCopied ? copyUrlCopied : copyUrl,
+                    src: isCopied ? copyUrlCopied : copyUrl,
                 }}
             />
         </CustomButton>
