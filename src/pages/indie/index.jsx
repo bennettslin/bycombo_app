@@ -296,7 +296,7 @@ The moral, then, is that low barriers to entry *don't* lead to democracy, but to
 Why has this century only given us "workhorse art" so far? It's simple: Under "indieocracy," if a work fails to go viral, we expect the artist to take it in stride, learn from listener feedback, and try anew. But a maker of "windfall art" will keep pressing their case, over and over, in hopes an elite might finally agree to advocate on their behalf. Which… is also how the *worst* artists behave!
 
 ${'  ' || `
-// TODO: Keep working on. Mention "tragedy of the commons." Repeat safeguards or guardrails?
+// TODO: Keep working on. Mention "tragedy of the commons." Repeat safeguards or guardrails? Sustainable?
 `}
 
 To be kind to its "creative middle class," then, indie rock ended up being cruel to our history makers— like ranchers killing off predators to protect their livestock. But this has led to overpopulation of the commons.
