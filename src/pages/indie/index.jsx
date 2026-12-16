@@ -679,7 +679,11 @@ Now, since indie artists do it all themselves, they must put in a further *80%* 
 
 **By allowing a band to benefit upfront from division of labor— and thus to form a whole greater than the sum of its parts— we can expect them to be *four* times better. Let's call this the 4x Law of Interdependence.**
 
-Which checks out, no? Of interdependent bands, the best *ever* is the Beatles, who are *certainly* four times better than whoever's the best indie artist! So victory is assured— because, now, what elite *won't* insist upon a BYCombo band like yours? Or, to borrow that old [Soviet joke](${REFERENCE_PATH}/soviet-joke#): "Indie rock is the longest and most painful route from interdependence to… interdependence."
+${'  ' || `
+// TODO: Review.
+`}
+
+Which checks out, no? The best *ever* interdependent band is the Beatles, who are *certainly* four times better than whoever's the best indie artist! So victory is assured— because, now, what elite *won't* insist upon a BYCombo band like yours? Or, to borrow that old [Soviet joke](${REFERENCE_PATH}/soviet-joke#): "Indie rock is the longest and most painful route from interdependence to… interdependence."
 
 ### Notes
 
