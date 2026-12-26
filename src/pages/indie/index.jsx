@@ -401,7 +401,7 @@ ${'  ' || `
 // TODO: Review a few more times.
 `}
 
-Still, if our kind isn't accepted as *friends*, we can yet be prized as *investments*! After all, a [smart investor](${REFERENCE_PATH}/smart-investor#) buys low and sells high— and in music, this means betting on us low-status outsiders with history-making talents. So if you've been shut out by both indie rock's "old-boy network" *and* its good intentions, then join BYCombo… and let the market's "[invisible hand](https://www.investopedia.com/terms/i/invisiblehand.asp)" help you instead!
+But if our kind *isn't* accepted as friends, we can still be prized as *investments*! After all, a [smart investor](${REFERENCE_PATH}/smart-investor#) buys low and sells high— and in music, this means betting on us low-status outsiders with history-making talents. So if you've been shut out by both indie rock's "old-boy network" *and* its good intentions, then join BYCombo… and let the market's "[invisible hand](https://www.investopedia.com/terms/i/invisiblehand.asp)" help you instead!
 
 ### ${++sectionCounter}. Elitism is the great equalizer
 
