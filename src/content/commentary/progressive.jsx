@@ -1,7 +1,11 @@
 export default {
     title: '"progressive"',
     body: `
-In observing the similarities between political and artistic beliefs, I should clarify what I mean by certain terms. Specifically, many treat "progressive" and "liberal" as distinct labels— whereas, to my mind, they're *not* mutually exclusive; rather, they sit along different axes of the "upright horseshoe."
+${'  ' || `
+// TODO: Review a few more times.
+`}
+
+In observing the similarities between political and artistic beliefs, I should clarify what I mean by certain terms. Specifically, many treat "progressive" and "liberal" as mutually exclusive terms, whereas to my mind, they're not: Rather, they sit along different axes of the "upright horseshoe."
 
 On the horizontal axis, for instance, the progressive on the left is opposed by the conservative on the right. Where they disagree is on how society— or the arts!— should be structured: A progressive chooses interdependence within the collective, spurred by top-down investment… while a conservative wants independence for the individual, bootstrapped from the bottom up.
 
